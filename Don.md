@@ -1,4 +1,3 @@
-Welcome to the Don wiki!
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -71,8 +70,8 @@ Welcome to the Don wiki!
     src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/nohamvuemba&color=%23ff5500&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=true">
   </iframe>
 
-  <!-- Bouton de don -->
-  <a class="don-btn" href="https://paypal.me/tonpseudo" target="_blank">💸 Faire un don via PayPal</a>
+  <!-- Bouton de don perso -->
+  <a class="don-btn" href="TON_LIEN_ICI" target="_blank">💸 Faire un don</a>
 
   <footer>
     <p>Merci pour ton soutien 🙏 – XCII</p>
